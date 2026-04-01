@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Vasudha 👋
 
-<!--
-**marjenallivasudha-coder/marjenallivasudha-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I’m currently learning Python and Java
+💻 Beginner building my coding skills step by step
+🚀 Aspiring Software Developer
 
-Here are some ideas to get you started:
+🔧 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python (Beginner)
+- Java (Beginner)
+
+📌 Projects
+
+- Decision Maker
+- Study Streak Tracker
+- Git Practice
+
+🎯 Goal
+
+- To become strong in programming and DSA
